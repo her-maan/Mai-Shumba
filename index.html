@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#090807" />
+  <meta name="description" content="A little world, written for the one I love." />
+  <title>Only, Always — a letter for you</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,500;6..96,600;6..96,700;6..96,400&family=Caveat+Brush&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="monogram" href="#home" aria-label="Only, Always home">O<span>·</span>A</a>
+    <span class="topnote">A PRIVATE COLLECTION · FOR ONE HEART</span>
+    <a class="sound-toggle" href="#letter" aria-label="Skip to the letter"><span></span> OPEN THE LETTER</a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-image"><img src="assets/little-world.jpg" alt="A quiet moment together, caught in a photograph" /></div>
+      <div class="hero-shade"></div>
+      <div class="hero-copy">
+        <p class="script rose tilt-one">for Mai Shumba, my favourite person</p>
+        <h1>Only<span class="heart">♥</span><br><em>always.</em></h1>
+        <p class="hero-deck">A little love across the miles<br>with all my heart signed yours.</p>
+      </div>
+      <div class="hero-foot"><span>VOL. I&nbsp; / &nbsp;THE KEEPSAKE EDITION</span><span>MADE WITH MY WHOLE HEART</span><span>SCROLL, WHENEVER YOU ARE READY&nbsp; ↓</span></div>
+      <span class="hero-number">01 — 06</span>
+    </section>
+
+    <section class="intro section-pad" id="letter">
+      <div class="section-label"><span>THE FIRST PAGE</span><span class="line"></span><span>01 / 04</span></div>
+      <div class="intro-grid">
+        <div><p class="eyebrow">MY DEAREST</p><h2>Somehow,<br>the world became<br><em>softer with you.</em></h2><p class="script rose tilt-two">and I noticed everything</p></div>
+        <div class="letter-copy"><p>My dearest Mai Shumba, before you, I thought the finest things in life announced themselves. Then you arrived, and I learnt that wonder may speak softly. It is in your voice travelling through a phone at the end of a long day, in a message that makes the miles feel less mighty, and in the comfort of knowing my heart has somewhere to belong. I miss the nearness of you, yet distance has taught me how faithfully love can reach. It crosses every mile without growing weary. Wherever we are, you are with me in all the little things. My heart has found its home in you, and shall keep choosing you, tenderly, for all my days.</p><span class="signature">Yours, in every season</span></div>
+      </div>
+      <div class="photo-pair"><figure class="snapshot snapshot-left"><img src="assets/first-light.jpg" alt="A smiling portrait, one of my favourite little memories"/><figcaption>MAI SHUMBA, PLEASE STOP BEING THIS CUTE</figcaption></figure><figure class="snapshot snapshot-right"><img src="assets/afternoon.jpg" alt="The two of us sharing a quiet moment"/><figcaption>MY FAVOURITE FACE TIME SCREEN</figcaption></figure><span class="photo-stamp">A MOMENT<br>KEPT FOREVER</span></div>
+    </section>
+
+    <section class="reveal-section section-pad" id="why">
+      <div class="section-label"><span>THE LITTLE THINGS</span><span class="line"></span><span>02 / 04</span></div>
+      <div class="reveal-grid"><div class="reveal-copy"><p class="eyebrow">A THOUSAND QUIET REASONS</p><h2>Every little thing<br>leads me <em>back to you.</em></h2><p class="body-copy">The secret is hidden in plain sight. Find the three small marks on this page, and discover what they spell.</p><button id="clueBtn" class="text-button">NEED A GENTLE HINT <span>↗</span></button><p id="hint" class="hint" hidden>The rose marks are numbered. Read them in order.</p></div>
+        <div class="polaroid-stack"><figure class="polaroid"><img src="assets/window-seat.jpg" alt="A photograph of us together by the window"/><figcaption>MY CAMERA ROLL CALLED, IT MISSES YOU TOO</figcaption></figure><span class="rose-mark mark-a" data-mark="1" title="Rose mark one">♥</span><span class="rose-mark mark-b" data-mark="2" title="Rose mark two">♥</span><span class="rose-mark mark-c" data-mark="3" title="Rose mark three">♥</span><span class="scribble">you make<br>the ordinary<br>golden</span></div></div>
+      <div class="riddle"><div class="riddle-heading"><span class="eyebrow">A LITTLE CIPHER</span><span class="lock-icon">⌑</span></div><p>Arrange the two letters, assembled from what the roses leave behind.</p><div class="cipher-row"><input id="answer" aria-label="Enter the two letter answer" placeholder="_ _" maxlength="12" autocomplete="off"/><button id="unlock" class="button-rose">UNFOLD THE NOTE&nbsp; ↗</button></div><p class="form-note" id="formNote" aria-live="polite">A loving hint: the answer is another word for the two of us.</p>
+        <div id="hidden-note" class="hidden-note" hidden><div class="section-label"><span>FOUND BY YOU</span><span class="line"></span><span>✳</span></div><p class="script rose">well, well, my clever love</p><p>Meine Liebe, I adore the way you make even silence feel companionable, though sometimes it reaches us through a little speaker and a thousand miles. Your voice is my favourite evening visitor. A message from you can brighten an ordinary afternoon; a call can make the distance sit quietly in the corner for a while. I miss your hand in mine, and I hold close the promise of the next embrace. Until that day, please know that my devotion is neither diminished by distance nor delayed by it. My heart is with you in every hour, keeping a place warm for the moment I can call you near again.</p></div>
+      </div>
+    </section>
+
+    <section class="interlude"><div class="interlude-photo"><img src="assets/held-hand.jpg" alt="Our hands held together"/></div><div class="interlude-text"><p class="eyebrow">A PROMISE, QUIETLY MADE</p><h2>Whatever the hour,<br><em>you have my hand.</em></h2><p class="script rose tilt-three">until the miles become a memory</p></div><div class="interlude-meta">THE THINGS I MEAN, WITHOUT EXCEPTION</div></section>
+
+    <section class="vows section-pad" id="vows">
+      <div class="section-label"><span>THE STEADY THINGS</span><span class="line"></span><span>03 / 04</span></div><div class="vows-head"><p class="eyebrow">A SMALL INVENTORY OF FOREVER</p><h2>My love is made<br>of <em>ordinary vows.</em></h2></div>
+      <div class="vow-list"><article class="vow"><span class="vow-no">I</span><div><h3>To meet you kindly</h3><p>Even when the day has asked too much of us, I will seek the softest way back to one another, whether by call, message, or the miles between.</p></div><span class="vow-mark">ALWAYS</span></article><article class="vow"><span class="vow-no">II</span><div><h3>To keep learning you</h3><p>Your heart is no familiar country to be taken for granted. I shall keep asking, listening, and being glad of every answer, even from far away.</p></div><span class="vow-mark">STILL</span></article><article class="vow"><span class="vow-no">III</span><div><h3>To be your safe harbour</h3><p>Babe, you may arrive tired, uncertain, or entirely undone. My arms shall never ask you to be anything but yourself, and shall always be waiting.</p></div><span class="vow-mark">HERE</span></article><article class="vow"><span class="vow-no">IV</span><div><h3>To choose us again</h3><p>Not merely in grand declarations, but in patient mornings and faithful evenings, until there are no miles left between us and as many tomorrows as life will lend.</p></div><span class="vow-mark">AND ON</span></article></div>
+    </section>
+
+    <section class="finale" id="always"><div class="finale-photo"><img src="assets/in-soft-light.jpg" alt="A tender portrait, held in soft light"/></div><div class="finale-copy"><p class="eyebrow">THE LAST PAGE, AND THE FIRST</p><p class="script rose">if your heart should ever wonder</p><h2>It is you.<br><em>It will be you.</em></h2><p class="final-letter">My sweetest Babe, if ever you find yourself wondering what you are to me, let this be my answer, written where you may return to it: you are my great joy and my gentlest certainty. Though the miles may keep us from each other's arms for now, they cannot keep you from my thoughts, my hopes, or the quiet place you have made in my heart. I shall love you through every bright hour and every difficult one, and greet each new day nearer to seeing you again. No distance, no change of fortune, no ordinary wear of years shall diminish the devotion I hold for you. I am yours in this life, with gratitude, with gladness, and always.</p><span class="final-sign">I love you <i>Mai Shumba.</i></span><button class="replay" id="replay">READ IT AGAIN&nbsp; ↗</button></div></section>
+  </main>
+  <footer><span>ONLY, ALWAYS</span><span>AN UNFINISHED LOVE LETTER · <span id="year"></span></span><a href="#home">BACK TO THE BEGINNING ↑</a></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
+
+
